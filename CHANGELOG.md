@@ -2,6 +2,10 @@
 
 All notable changes to Memory Mirror are documented here. The project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- Link the app back to the Selimoglu studio and keep one support link, in the footer.
+
 ## 1.0.0 — 2026-11-13
 
 First public release.
