@@ -1,6 +1,6 @@
 # Deployment
 
-Memory Mirror is a static site: `npm run build` produces a `dist/` folder that a static host can serve. The production deployment is [memory-mirror-app.vercel.app](https://memory-mirror-app.vercel.app/). Reproduce the security headers below on any other host and verify the actual live response; the source configuration alone does not prove deployment behavior.
+Memory Mirror is a static site: `npm run build` produces a `dist/` folder that a static host can serve. The production deployment is [memory-mirror.selimoglu.org](https://memory-mirror.selimoglu.org/). Reproduce the security headers below on any other host and verify the actual live response; the source configuration alone does not prove deployment behavior.
 
 ## Build
 

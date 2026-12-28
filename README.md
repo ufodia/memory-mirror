@@ -7,7 +7,7 @@
 <p align="center">An open-source browser workbench for inspecting your export, understanding its findings, and planning a careful cleanup.</p>
 
 <p align="center">
-  <a href="https://memory-mirror-app.vercel.app/"><b>Open the live workbench</b></a> ·
+  <a href="https://memory-mirror.selimoglu.org/"><b>Open the live workbench</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
   <a href="#supported-formats">Supported formats</a> ·
   <a href="#what-it-finds">What it finds</a> ·
@@ -61,7 +61,7 @@ ChatGPT, Claude and other chat tools can leave you with a large history that is 
 
 ## Quick start
 
-**Try it in your browser:** [memory-mirror-app.vercel.app](https://memory-mirror-app.vercel.app/). Choose **Try the synthetic demo** before opening your own files. The demo runs the real review workflow on labeled, synthetic input.
+**Try it in your browser:** [memory-mirror.selimoglu.org](https://memory-mirror.selimoglu.org/). Choose **Try the synthetic demo** before opening your own files. The demo runs the real review workflow on labeled, synthetic input.
 
 > **Start with the synthetic demo.** It uses invented details and public test values, so you can inspect the workflow before opening a personal export.
 >
