@@ -4,6 +4,19 @@
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/((?!google6beb3f6bb777667e\\.html).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "memory-mirror-app.vercel.app"
+        }
+      ],
+      "destination": "https://memory-mirror.selimoglu.org/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
